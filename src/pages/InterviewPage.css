@@ -1,0 +1,519 @@
+/* ============================================
+   Interview Page Styles
+   ============================================ */
+
+.interview-page {
+  min-height: 100vh;
+  padding-top: 4.5rem;
+  display: flex;
+  flex-direction: column;
+  background: var(--color-bg-primary);
+}
+
+/* ---------- Header ---------- */
+.interview-header {
+  position: sticky;
+  top: 4.5rem;
+  z-index: 50;
+  background: rgba(10, 10, 15, 0.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.85rem 0;
+}
+
+.interview-header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.interview-header__left {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.interview-header__icon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-accent-gradient-3);
+  border-radius: var(--radius-md);
+  color: white;
+  font-size: 1.15rem;
+}
+
+.interview-header__title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.interview-header__subtitle {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+}
+
+.interview-header__right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* ---------- Progress ---------- */
+.interview-progress {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.interview-progress__bar {
+  width: 120px;
+  height: 6px;
+  background: var(--color-bg-tertiary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.interview-progress__fill {
+  height: 100%;
+  background: var(--color-accent-gradient-3);
+  border-radius: var(--radius-full);
+}
+
+.interview-progress__text {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-accent-secondary);
+  font-family: var(--font-mono);
+  min-width: 32px;
+}
+
+/* ---------- Body ---------- */
+.interview-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: var(--space-3xl);
+}
+
+/* ---------- Chat Area ---------- */
+.chat-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  max-width: 800px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.chat-messages {
+  flex: 1;
+  padding: var(--space-xl) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+/* ---------- Chat Messages ---------- */
+.chat-message {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  max-width: 85%;
+}
+
+.chat-message--bot {
+  align-self: flex-start;
+}
+
+.chat-message--user {
+  align-self: flex-end;
+  flex-direction: row-reverse;
+}
+
+.chat-message__avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.chat-message__avatar--bot {
+  background: var(--color-accent-gradient-3);
+  color: white;
+}
+
+.chat-message__avatar--user {
+  background: var(--color-accent-gradient-2);
+  color: white;
+}
+
+.chat-message__bubble {
+  padding: 0.85rem 1.15rem;
+  border-radius: var(--radius-lg);
+  max-width: 100%;
+}
+
+.chat-message__bubble--bot {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-top-left-radius: 4px;
+}
+
+.chat-message__bubble--user {
+  background: rgba(108, 99, 255, 0.12);
+  border: 1px solid rgba(108, 99, 255, 0.2);
+  border-top-right-radius: 4px;
+}
+
+.chat-message__text {
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--color-text-primary);
+  white-space: pre-line;
+}
+
+/* ---------- Options ---------- */
+.chat-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.chat-option-btn {
+  padding: 0.45rem 1rem;
+  border-radius: var(--radius-full);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-accent-secondary);
+  background: rgba(0, 212, 170, 0.08);
+  border: 1px solid rgba(0, 212, 170, 0.2);
+  cursor: pointer;
+  transition: all var(--transition-normal);
+}
+
+.chat-option-btn:hover:not(:disabled) {
+  background: rgba(0, 212, 170, 0.18);
+  border-color: rgba(0, 212, 170, 0.4);
+  transform: translateY(-1px);
+}
+
+.chat-option-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+/* ---------- Typing Indicator ---------- */
+.typing-indicator {
+  display: flex;
+  gap: 4px;
+  padding: 4px 0;
+}
+
+.typing-indicator span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-text-muted);
+  animation: typingBounce 1.4s ease-in-out infinite;
+}
+
+.typing-indicator span:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.typing-indicator span:nth-child(3) {
+  animation-delay: 0.4s;
+}
+
+@keyframes typingBounce {
+  0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+  30% { transform: translateY(-6px); opacity: 1; }
+}
+
+/* ---------- Input Area ---------- */
+.chat-input-area {
+  position: sticky;
+  bottom: 0;
+  background: var(--color-bg-primary);
+  padding: var(--space-md) 0;
+  border-top: 1px solid var(--color-border);
+}
+
+.chat-input-wrapper {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.5rem;
+  background: var(--color-bg-input);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 0.5rem 0.5rem 0.5rem 1rem;
+  transition: border-color var(--transition-normal);
+}
+
+.chat-input-wrapper:focus-within {
+  border-color: var(--color-accent-primary);
+  box-shadow: 0 0 0 3px var(--color-border-glow);
+}
+
+.chat-input {
+  flex: 1;
+  resize: none;
+  min-height: 24px;
+  max-height: 120px;
+  padding: 0.35rem 0;
+  font-size: 0.92rem;
+  color: var(--color-text-primary);
+  line-height: 1.5;
+}
+
+.chat-input::placeholder {
+  color: var(--color-text-muted);
+}
+
+.chat-send-btn {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-md);
+  background: var(--color-accent-gradient-3);
+  color: white;
+  font-size: 1.1rem;
+  flex-shrink: 0;
+  transition: all var(--transition-normal);
+}
+
+.chat-send-btn:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 15px rgba(0, 212, 170, 0.3);
+}
+
+.chat-send-btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.chat-input-hint {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  margin-top: 0.4rem;
+  text-align: center;
+}
+
+/* ---------- Resume Output ---------- */
+.interview-result {
+  max-width: 800px;
+  width: 100%;
+  margin: var(--space-2xl) auto 0;
+}
+
+.interview-result__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-lg);
+  flex-wrap: wrap;
+  gap: var(--space-md);
+}
+
+.interview-result__header h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.interview-result__actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Resume output card */
+.resume-output {
+  padding: var(--space-2xl);
+  margin-bottom: var(--space-lg);
+}
+
+.resume-output__header {
+  margin-bottom: var(--space-xl);
+  padding-bottom: var(--space-lg);
+  border-bottom: 2px solid var(--color-accent-primary);
+}
+
+.resume-output__name {
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 0.2rem;
+}
+
+.resume-output__title {
+  font-size: 1rem;
+  color: var(--color-accent-primary);
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.resume-output__contact {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+}
+
+.resume-output__section {
+  margin-bottom: var(--space-lg);
+}
+
+.resume-output__section-title {
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--color-accent-secondary);
+  margin-bottom: 0.6rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.resume-output__section p {
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: var(--color-text-secondary);
+}
+
+.resume-output__bullets {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.resume-output__bullets li {
+  position: relative;
+  padding-left: 1.2rem;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--color-text-secondary);
+}
+
+.resume-output__bullets li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: var(--color-accent-primary);
+  font-weight: 700;
+}
+
+.resume-output__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.resume-output__skill {
+  padding: 0.3rem 0.8rem;
+  border-radius: var(--radius-full);
+  font-size: 0.82rem;
+  font-weight: 500;
+  background: rgba(108, 99, 255, 0.1);
+  color: var(--color-accent-primary);
+  border: 1px solid rgba(108, 99, 255, 0.15);
+}
+
+/* ---------- AI Suggestions ---------- */
+.interview-suggestions {
+  padding: var(--space-xl);
+}
+
+.interview-suggestions__title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-accent-warning);
+  margin-bottom: var(--space-md);
+}
+
+.interview-suggestions__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.interview-suggestions__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.suggestion-icon {
+  color: var(--color-accent-secondary);
+  flex-shrink: 0;
+  margin-top: 3px;
+  font-size: 1rem;
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 768px) {
+  .interview-header__inner {
+    flex-direction: column;
+    gap: 0.75rem;
+    align-items: flex-start;
+  }
+
+  .interview-header__right {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .interview-progress__bar {
+    width: 80px;
+  }
+
+  .chat-message {
+    max-width: 95%;
+  }
+
+  .chat-message__avatar {
+    width: 28px;
+    height: 28px;
+    font-size: 0.7rem;
+  }
+
+  .interview-result__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .resume-output {
+    padding: var(--space-lg);
+  }
+
+  .resume-output__name {
+    font-size: 1.3rem;
+  }
+
+  .resume-output__contact {
+    flex-direction: column;
+    gap: 0.3rem;
+  }
+}

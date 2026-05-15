@@ -5,6 +5,7 @@ import LandingPage from './pages/LandingPage';
 import BuilderPage from './pages/BuilderPage';
 import PreviewPage from './pages/PreviewPage';
 import PortfolioPage from './pages/PortfolioPage';
+import InterviewPage from './pages/InterviewPage';
 import './App.css';
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
           <Route path="/" element={<><Navbar /><LandingPage /></>} />
           <Route path="/builder" element={<><Navbar /><BuilderPage /></>} />
           <Route path="/preview" element={<><Navbar /><PreviewPage /></>} />
+          <Route path="/interview" element={<><Navbar /><InterviewPage /></>} />
           <Route path="/portfolio" element={<PortfolioPage />} />
         </Routes>
       </div>
@@ -23,3 +25,4 @@ function App() {
 }
 
 export default App;
+

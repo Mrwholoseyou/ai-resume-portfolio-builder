@@ -52,6 +52,13 @@ export default function Navbar() {
             Builder
           </Link>
           <Link
+            to="/interview"
+            className={`navbar__link ${location.pathname === '/interview' ? 'navbar__link--active' : ''}`}
+            id="nav-interview"
+          >
+            AI Interview
+          </Link>
+          <Link
             to="/preview"
             className={`navbar__link ${location.pathname === '/preview' ? 'navbar__link--active' : ''}`}
             id="nav-preview"
@@ -94,6 +101,7 @@ export default function Navbar() {
           >
             <Link to="/" className="navbar__mobile-link" id="nav-mobile-home">Home</Link>
             <Link to="/builder" className="navbar__mobile-link" id="nav-mobile-builder">Builder</Link>
+            <Link to="/interview" className="navbar__mobile-link" id="nav-mobile-interview">AI Interview</Link>
             <Link to="/preview" className="navbar__mobile-link" id="nav-mobile-preview">Preview</Link>
             <Link to="/portfolio" className="navbar__mobile-link" id="nav-mobile-portfolio">Portfolio</Link>
             <Link to="/builder" className="btn btn-primary" style={{ marginTop: '0.5rem' }} id="nav-mobile-get-started">
