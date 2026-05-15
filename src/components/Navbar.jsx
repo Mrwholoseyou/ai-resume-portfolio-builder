@@ -52,11 +52,18 @@ export default function Navbar() {
             Builder
           </Link>
           <Link
+            to="/workspace"
+            className={`navbar__link ${location.pathname === '/workspace' ? 'navbar__link--active' : ''}`}
+            id="nav-workspace"
+          >
+            AI Workspace
+          </Link>
+          <Link
             to="/interview"
             className={`navbar__link ${location.pathname === '/interview' ? 'navbar__link--active' : ''}`}
             id="nav-interview"
           >
-            AI Interview
+            Interview
           </Link>
           <Link
             to="/preview"
@@ -75,7 +82,7 @@ export default function Navbar() {
         </div>
 
         <div className="navbar__actions">
-          <Link to="/builder" className="btn btn-primary btn-sm" id="nav-get-started">
+          <Link to="/workspace" className="btn btn-primary btn-sm" id="nav-get-started">
             Get Started
           </Link>
         </div>
@@ -100,11 +107,12 @@ export default function Navbar() {
             transition={{ duration: 0.3 }}
           >
             <Link to="/" className="navbar__mobile-link" id="nav-mobile-home">Home</Link>
+            <Link to="/workspace" className="navbar__mobile-link" id="nav-mobile-workspace">AI Workspace</Link>
             <Link to="/builder" className="navbar__mobile-link" id="nav-mobile-builder">Builder</Link>
-            <Link to="/interview" className="navbar__mobile-link" id="nav-mobile-interview">AI Interview</Link>
+            <Link to="/interview" className="navbar__mobile-link" id="nav-mobile-interview">Interview</Link>
             <Link to="/preview" className="navbar__mobile-link" id="nav-mobile-preview">Preview</Link>
             <Link to="/portfolio" className="navbar__mobile-link" id="nav-mobile-portfolio">Portfolio</Link>
-            <Link to="/builder" className="btn btn-primary" style={{ marginTop: '0.5rem' }} id="nav-mobile-get-started">
+            <Link to="/workspace" className="btn btn-primary" style={{ marginTop: '0.5rem' }} id="nav-mobile-get-started">
               Get Started
             </Link>
           </motion.div>

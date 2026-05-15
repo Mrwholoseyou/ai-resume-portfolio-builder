@@ -121,7 +121,7 @@ export default function LandingPage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.5, duration: 0.6 }}
             >
-              <Link to="/builder" className="btn btn-primary btn-lg" id="hero-build-btn">
+              <Link to="/workspace" className="btn btn-primary btn-lg" id="hero-build-btn">
                 <HiOutlinePencilAlt />
                 Start Building Free
                 <HiOutlineArrowRight />
@@ -309,7 +309,7 @@ export default function LandingPage() {
               Join thousands of professionals who have already crafted their perfect resume.
               It's free, fast, and powered by AI.
             </p>
-            <Link to="/builder" className="btn btn-primary btn-lg" id="cta-start-btn">
+            <Link to="/workspace" className="btn btn-primary btn-lg" id="cta-start-btn">
               <HiOutlineSparkles />
               Start Building Now
               <HiOutlineArrowRight />
