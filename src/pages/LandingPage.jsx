@@ -280,21 +280,17 @@ export default function LandingPage() {
                 <span className="badge badge-primary">
                   <HiOutlineAcademicCap /> Chemistry Graduate
                 </span>
-                <span className="badge badge-secondary">PhD Applicant — USA</span>
-                <span className="badge badge-tertiary">Computational Research</span>
+                <span className="badge badge-secondary">Funded PhD Admits — USA &amp; Canada</span>
+                <span className="badge badge-tertiary">~2 Yrs Industry R&amp;D</span>
               </div>
               <p className="about-creator__bio">
-                Mayurdhvajsinh Raulji is a chemistry graduate whose research background in organic
-                synthesis and computational methods informed a straightforward observation: scientists
-                and researchers consistently underrepresent their qualifications in application
-                documents — not from lack of substance, but from unfamiliarity with professional
-                communication conventions. Currently navigating the PhD application process in the
-                United States, he built the AI Resume &amp; Portfolio Builder to eliminate that friction,
-                translating domain expertise into structured, compelling narratives without requiring
-                the user to master an entirely separate skill set. The tool applies AI-assisted text
-                refinement to unstructured input, making it particularly effective for students and
-                early-career researchers who need precision in how their work is communicated,
-                not just performed.
+                Mayurdhvajsinh Raulji holds a chemistry degree and brings nearly two years of R&amp;D
+                experience from an industry CRO. He has received offers for fully funded PhD programs
+                in both the United States and Canada. He built this tool after observing a consistent
+                gap: researchers and scientists with strong technical records routinely struggle to
+                translate that work into effective professional documents. The AI Resume &amp; Portfolio
+                Builder addresses that gap directly — converting unstructured input into polished,
+                structured output, without requiring users to develop an entirely separate skill set.
               </p>
             </div>
           </motion.div>
