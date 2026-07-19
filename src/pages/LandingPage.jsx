@@ -4,7 +4,7 @@ import {
   HiOutlineSparkles, HiOutlineDocumentText, HiOutlineTemplate,
   HiOutlineDownload, HiOutlineGlobeAlt, HiOutlineLightningBolt,
   HiOutlineColorSwatch, HiOutlinePencilAlt, HiOutlineArrowRight,
-  HiOutlineCheckCircle, HiOutlineUser, HiOutlineAcademicCap
+  HiOutlineCheckCircle, HiOutlineUser, HiOutlineAcademicCap, HiOutlineMail
 } from 'react-icons/hi';
 import './LandingPage.css';
 
@@ -281,6 +281,9 @@ export default function LandingPage() {
                   <HiOutlineAcademicCap /> Chemistry Graduate
                 </span>
                 <span className="badge badge-secondary">~2 Yrs Industry R&amp;D</span>
+                <a href="mailto:Mayursinh098@gmail.com" className="badge badge-tertiary" style={{textDecoration: 'none', color: 'inherit'}}>
+                  <HiOutlineMail /> Mayursinh098@gmail.com
+                </a>
               </div>
             </div>
           </motion.div>
