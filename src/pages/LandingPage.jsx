@@ -280,13 +280,11 @@ export default function LandingPage() {
                 <span className="badge badge-primary">
                   <HiOutlineAcademicCap /> Chemistry Graduate
                 </span>
-                <span className="badge badge-secondary">Funded PhD Admits — USA &amp; Canada</span>
-                <span className="badge badge-tertiary">~2 Yrs Industry R&amp;D</span>
+                <span className="badge badge-secondary">~2 Yrs Industry R&amp;D</span>
               </div>
               <p className="about-creator__bio">
                 Mayurdhvajsinh Raulji holds a chemistry degree and brings nearly two years of R&amp;D
-                experience from an industry CRO. He has received offers for fully funded PhD programs
-                in both the United States and Canada. He built this tool after observing a consistent
+                experience from an industry CRO. He built this tool after observing a consistent
                 gap: researchers and scientists with strong technical records routinely struggle to
                 translate that work into effective professional documents. The AI Resume &amp; Portfolio
                 Builder addresses that gap directly — converting unstructured input into polished,
