@@ -282,14 +282,6 @@ export default function LandingPage() {
                 </span>
                 <span className="badge badge-secondary">~2 Yrs Industry R&amp;D</span>
               </div>
-              <p className="about-creator__bio">
-                Mayurdhvajsinh Raulji holds a chemistry degree and brings nearly two years of R&amp;D
-                experience from an industry CRO. He built this tool after observing a consistent
-                gap: researchers and scientists with strong technical records routinely struggle to
-                translate that work into effective professional documents. The AI Resume &amp; Portfolio
-                Builder addresses that gap directly — converting unstructured input into polished,
-                structured output, without requiring users to develop an entirely separate skill set.
-              </p>
             </div>
           </motion.div>
         </div>
